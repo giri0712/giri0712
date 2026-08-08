@@ -1,6 +1,6 @@
 # 💫 About Me:
 Hi, I'm Giri 👋
-2nd-year CSE (AI/ML) undergrad at VIT-AP University, building my path toward backend development — one project at a time.
+3rd-year CSE (AI/ML) undergrad at VIT-AP University, building my path toward backend development — one project at a time.
 I believe in letting code speak louder than words.
 
 <br/>
